@@ -1,0 +1,14 @@
+{
+  "name": "agent-bounty-board",
+  "version": "1.0.0",
+  "description": "Agent bounty board - fix for findTaskByIssueUrl URL normalisation",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "vitest": "^3.1.0",
+    "typescript": "^5.8.0"
+  }
+}
